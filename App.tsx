@@ -1,7 +1,6 @@
 
 import React from 'react';
 import { HashRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import { AppProvider, useApp } from './context/AppContext';
 import { UserRole } from './types';
 import Layout from './components/Layout';
 import Login from './pages/Login';
